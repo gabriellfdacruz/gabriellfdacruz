@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back-End`**
 
-Ola me chamo Gabriel Leite Ferreira Da Cruz, sou do Parana e atualmente busco me aprifundar na area de tecnologia, por meio deste perfil compartilho alguns de meus codigos e algumas solucoes encontradas por mim em alguns codigos.
+Ola me chamo Gabriel Leite Ferreira Da Cruz, sou do Parana e atualmente busco me aprofundar na area de tecnologia, por meio deste perfil compartilho alguns de meus codigos e algumas solucoes encontradas por mim em alguns codigos.
 
 ---
 
